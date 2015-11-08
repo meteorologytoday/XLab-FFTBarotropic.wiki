@@ -1,3 +1,7 @@
+# Author:
+
+Hsu, Tien-Yiao
+
 # Method
 
 1. Pseudo-spectral method (2/3 rule applied)
